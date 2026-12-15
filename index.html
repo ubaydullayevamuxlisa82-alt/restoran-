@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sajida</title>
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="div_nav1">
+            <a href="">Lazzat Restoran</a>
+            <a href="#menyu"> Menyu </a>
+            <a href="#aksiyalar">Aksiyalar</a>
+            <a href="#biz-haqimizda">Biz haqimizda</a>
+        </div>
+        <div class="div_nav2">
+            <span id="savatBtn">Savat (0)</span>
+            <button id="kirishBtn" class="btn1">Kirish</button>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Mazali taomlar - eshigingizgacha</h1>
+            <p>Issiq, yangi va tez yetkazib berish. Buyurtmani 2 daqiqada bering.</p>
+            <button class="buyurtma" href="#menyu">Buyurtma berish</button>
+
+            <div class="chips">
+                <button class="chip"><a href="#milliy">Barchasi</a></button>
+                <a href="#milliy" class="chip">Milliy</a>
+                <a href="#fast" class="chip">Fast food</a>
+                <a href="#salatlar" class="chip">Salatlar</a>
+                <a href="#ichimlik" class="chip">Ichimlik</a>
+            </div>
+        </div>
+
+        <div class="hero-img">
+            <img src="img1.png" alt="" class="slayd">
+            <img src="img2.png" alt="" class="slayd">
+            <img src="img3.png" alt="" class="slayd">
+        </div>
+    </section>
+
+    <section id="menyu" class="mashhur">
+        <h2>Mashhur taomlar</h2>
+        <div class="menu-grid">
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="img4.png" alt="Osh (Palov)">
+                    <div class="card-info">
+                        <div class="card-name">Osh (Palov)</div>
+                        <div class="card-price">45 000 so'm</div>
+                        <button class="btn_savat" data-nom="Osh (Palov)" data-narx="45 000 so'm" data-rasm="img4.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+                <div class="oyna" id="oyna">
+                    <div class="oyna_ichi">
+                        <button class="oyna_yopish" id="yopishBtn">✕</button>
+
+                        <div class="oyna_chap">
+                            <div class="rasm_quti">
+                                <span class="yangi"></span>
+                                <img id="oynaRasm" src="" alt="">
+                            </div>
+                            <h3 id="oynaNom"></h3>
+                            <p id="oynaTavsif"></p>
+                        </div>
+
+                        <div class="oyna_ong">
+                            <div class="variant_sarlavha">
+                                <div>
+                                    <h4>Ichimlik</h4>
+                                    <span>Bitta variantni tanlang</span>
+                                </div>
+                                
+                            </div>
+
+                            <div class="variantlar" id="variantlar"></div>
+
+                            <button class="btn1" id="qoshishBtn"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="lagmon.png" alt="Lag'mon">
+                    <div class="card-info">
+                        <div class="card-name">Lag'mon</div>
+                        <div class="card-price">38 000 so'm</div>
+                        <button class="btn_savat" data-nom="Lag'mon" data-narx="38 000 so'm" data-rasm="lagmon.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img2.png" alt="Shashlik">
+                    <div class="card-info">
+                        <div class="card-name">Shashlik</div>
+                        <div class="card-price">52 000 so'm</div>
+                        <button class="btn_savat" data-nom="Shashlik" data-narx="52 000 so'm" data-rasm="img2.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img6.png" alt="Manti">
+                    <div class="card-info">
+                        <div class="card-name">Chuchvara</div>
+                        <div class="card-price">34 000 so'm</div>
+                        <button class="btn_savat" data-nom="Chuchvara" data-narx="34 000 so'm" data-rasm="img6.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div><br><br>
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="img3.png" alt="Burger">
+                    <div class="card-info">
+                        <div class="card-name">Burger</div>
+                        <div class="card-price">42 000 so'm</div>
+                        <button class="btn_savat" data-nom="Burger" data-narx="42 000 so'm" data-rasm="img3.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img7.png" alt="Pitsa">
+                    <div class="card-info">
+                        <div class="card-name">Pitsa</div>
+                        <div class="card-price">68 000 so'm</div>
+                        <button class="btn_savat" data-nom="Pitsa" data-narx="68 000 so'm" data-rasm="img7.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img8.png" alt="Sezar salat">
+                    <div class="card-info">
+                        <div class="card-name">Sezar salat</div>
+                        <div class="card-price">36 000 so'm</div>
+                        <button class="btn_savat" data-nom="Sezar salat" data-narx="36 000 so'm" data-rasm="img8.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="manti.png" alt="Manti">
+                    <div class="card-info">
+                        <div class="card-name">Manti</div>
+                        <div class="card-price">40 000 so'm</div>
+                        <button class="btn_savat" data-nom="Manti" data-narx="40 000 so'm" data-rasm="manti.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="milliy" class="mashhur">
+        <h2>Milliy</h2>
+        <div class="menu-grid">
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="img4.png" alt="Osh (Palov)">
+                    <div class="card-info">
+                        <div class="card-name">Osh (Palov)</div>
+                        <div class="card-price">45 000 so'm</div>
+                        <button class="btn_savat" data-nom="Osh (Palov)" data-narx="45 000 so'm" data-rasm="img4.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="lagmon.png" alt="Lag'mon">
+                    <div class="card-info">
+                        <div class="card-name">Lag'mon</div>
+                        <div class="card-price">38 000 so'm</div>
+                        <button class="btn_savat" data-nom="Lag'mon" data-narx="38 000 so'm" data-rasm="lagmon.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="tokoshi.png" alt="Tokoshi">
+                    <div class="card-info">
+                        <div class="card-name">Tokoshi</div>
+                        <div class="card-price">35 000 so'm</div>
+                        <button class="btn_savat" data-nom="Tokoshi" data-narx="35 000 so'm" data-rasm="tokoshi.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="manti.png" alt="Manti">
+                    <div class="card-info">
+                        <div class="card-name">Manti</div>
+                        <div class="card-price">34 000 so'm</div>
+                        <button class="btn_savat" data-nom="Manti" data-narx="34 000 so'm" data-rasm="manti.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div><br><br>
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="xalim.png" alt="Xalim">
+                    <div class="card-info">
+                        <div class="card-name">Xalim</div>
+                        <div class="card-price">42 000 so'm</div>
+                        <button class="btn_savat" data-nom="Xalim" data-narx="42 000 so'm" data-rasm="xalim.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="mastava.png" alt="Mastava">
+                    <div class="card-info">
+                        <div class="card-name">Mastava</div>
+                        <div class="card-price">30 000 so'm</div>
+                        <button class="btn_savat" data-nom="Mastava" data-narx="30 000 so'm" data-rasm="mastava.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="shorva.png" alt="Shorva">
+                    <div class="card-info">
+                        <div class="card-name">Shorva</div>
+                        <div class="card-price">36 000 so'm</div>
+                        <button class="btn_savat" data-nom="Shorva" data-narx="36 000 so'm" data-rasm="shorva.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="somsa.png" alt="Somsa">
+                    <div class="card-info">
+                        <div class="card-name">Somsa</div>
+                        <div class="card-price">12 000 so'm donasi</div>
+                        <button class="btn_savat" data-nom="Somsa" data-narx="12 000 so'm" data-rasm="somsa.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="fast" class="mashhur">
+        <h2>Fast Food</h2>
+        <div class="menu-grid">
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="lavash.png" alt="Lavash">
+                    <div class="card-info">
+                        <div class="card-name">Lavash</div>
+                        <div class="card-price">35 000 so'm</div>
+                        <button class="btn_savat" data-nom="Lavash" data-narx="35 000 so'm" data-rasm="lavash.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="kfc.png" alt="KFC">
+                    <div class="card-info">
+                        <div class="card-name">KFC</div>
+                        <div class="card-price">38 000 so'm</div>
+                        <button class="btn_savat" data-nom="KFC" data-narx="38 000 so'm" data-rasm="kfc.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="nagets.png" alt="Nagets">
+                    <div class="card-info">
+                        <div class="card-name">Nagets</div>
+                        <div class="card-price">25 000 so'm</div>
+                        <button class="btn_savat" data-nom="Nagets" data-narx="25 000 so'm" data-rasm="nagets.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="fri.png" alt="Fri">
+                    <div class="card-info">
+                        <div class="card-name">Fri</div>
+                        <div class="card-price">15 000 so'm</div>
+                        <button class="btn_savat" data-nom="Fri" data-narx="15 000 so'm" data-rasm="fri.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div><br><br>
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="img3.png" alt="Burger">
+                    <div class="card-info">
+                        <div class="card-name">Burger</div>
+                        <div class="card-price">42 000 so'm</div>
+                        <button class="btn_savat" data-nom="Burger" data-narx="42 000 so'm" data-rasm="img3.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img7.png" alt="Pitsa">
+                    <div class="card-info">
+                        <div class="card-name">Pitsa</div>
+                        <div class="card-price">68 000 so'm</div>
+                        <button class="btn_savat" data-nom="Pitsa" data-narx="68 000 so'm" data-rasm="img7.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="hot.png" alt="Hot-dog">
+                    <div class="card-info">
+                        <div class="card-name">Hot-dog</div>
+                        <div class="card-price">22 000 so'm</div>
+                        <button class="btn_savat" data-nom="Hot-dog" data-narx="22 000 so'm" data-rasm="hot.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="sushi.png" alt="Sushi">
+                    <div class="card-info">
+                        <div class="card-name">Sushi</div>
+                        <div class="card-price">50 000 so'm</div>
+                        <button class="btn_savat" data-nom="Sushi" data-narx="50 000 so'm" data-rasm="sushi.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="salatlar" class="mashhur">
+        <h2>Salatlar</h2>
+        <div class="menu-grid">
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="kapriz.png" alt="Murskoy Kapriz">
+                    <div class="card-info">
+                        <div class="card-name">Murskoy Kapriz</div>
+                        <div class="card-price">42 000 so'm</div>
+                        <button class="btn_savat" data-nom="Murskoy Kapriz" data-narx="42 000 so'm" data-rasm="kapriz.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="olivye.png" alt="Olivye">
+                    <div class="card-info">
+                        <div class="card-name">Olivye</div>
+                        <div class="card-price">38 000 so'm</div>
+                        <button class="btn_savat" data-nom="Olivye" data-narx="38 000 so'm" data-rasm="olivye.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="achuchu.png" alt="Achuchu">
+                    <div class="card-info">
+                        <div class="card-name">Achuchu</div>
+                        <div class="card-price">20 000 so'm</div>
+                        <button class="btn_savat" data-nom="Achuchu" data-narx="20 000 so'm" data-rasm="achuchu.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="goshli.png" alt="Goshli salat">
+                    <div class="card-info">
+                        <div class="card-name">Goshli salat</div>
+                        <div class="card-price">42 000 so'm</div>
+                        <button class="btn_savat" data-nom="Goshli salat" data-narx="42 000 so'm" data-rasm="goshli.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div><br><br>
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="baqlajon.png" alt="Baqlajon salat">
+                    <div class="card-info">
+                        <div class="card-name">Baqlajon salat</div>
+                        <div class="card-price">42 000 so'm</div>
+                        <button class="btn_savat" data-nom="Baqlajon salat" data-narx="42 000 so'm" data-rasm="baqlajon.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="bodring.png" alt="Bodring salat">
+                    <div class="card-info">
+                        <div class="card-name">Bodring salat</div>
+                        <div class="card-price">42 000 so'm</div>
+                        <button class="btn_savat" data-nom="Bodring salat" data-narx="42 000 so'm" data-rasm="bodring.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img8.png" alt="Sezar salat">
+                    <div class="card-info">
+                        <div class="card-name">Sezar salat</div>
+                        <div class="card-price">42 000 so'm</div>
+                        <button class="btn_savat" data-nom="Sezar salat" data-narx="42 000 so'm" data-rasm="img8.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="diyeta.png" alt="Diyeta salat">
+                    <div class="card-info">
+                        <div class="card-name">Diyeta salat</div>
+                        <div class="card-price">25 000 so'm</div>
+                        <button class="btn_savat" data-nom="Diyeta salat" data-narx="25 000 so'm" data-rasm="diyeta.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="ichimlik" class="mashhur">
+        <h2>Ichimlik</h2>
+        <div class="menu-grid">
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="kola.png" alt="Kola">
+                    <div class="card-info">
+                        <div class="card-name">Kola</div>
+                        <div class="card-price">15 000 so'm</div>
+                        <button class="btn_savat" data-nom="Kola" data-narx="15 000 so'm" data-rasm="kola.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="fanta.png" alt="Fanta">
+                    <div class="card-info">
+                        <div class="card-name">Fanta</div>
+                        <div class="card-price">15 000 so'm</div>
+                        <button class="btn_savat" data-nom="Fanta" data-narx="15 000 so'm" data-rasm="fanta.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="pepsi.png" alt="Pepsi">
+                    <div class="card-info">
+                        <div class="card-name">Pepsi</div>
+                        <div class="card-price">15 000 so'm</div>
+                        <button class="btn_savat" data-nom="Pepsi" data-narx="15 000 so'm" data-rasm="pepsi.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="sprite.png" alt="Sprite">
+                    <div class="card-info">
+                        <div class="card-name">Sprite</div>
+                        <div class="card-price">15 000 so'm</div>
+                        <button class="btn_savat" data-nom="Sprite" data-narx="15 000 so'm" data-rasm="sprite.png">
+                            Savatga qo'shish
+                        </button> 
+                    </div>
+                </div>
+            </div><br><br>
+
+            <div class="div_grid">
+                <div class="card">
+                    <img src="choy.png" alt="Qora Choy">
+                    <div class="card-info">
+                        <div class="card-name">Choy</div>
+                        <div class="card-price">5 000 so'm</div>
+                        <button class="btn_savat" data-nom="Choy" data-narx="5 000 so'm" data-rasm="choy.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="limon.png" alt="Limon choy">
+                    <div class="card-info">
+                        <div class="card-name">Limon choy</div>
+                        <div class="card-price">7 000 so'm</div>
+                        <button class="btn_savat" data-nom="Limon choy" data-narx="7 000 so'm" data-rasm="limon.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="kok.png" alt="Kok choy">
+                    <div class="card-info">
+                        <div class="card-name">Kok choy</div>
+                        <div class="card-price">5 000 so'm</div>
+                        <button class="btn_savat" data-nom="Kok choy" data-narx="5 000 so'm" data-rasm="kok.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="suv.png" alt="Suv">
+                    <div class="card-info">
+                        <div class="card-name">Suv</div>
+                        <div class="card-price">3 000 so'm</div>
+                        <button class="btn_savat" data-nom="Suv" data-narx="3 000 so'm" data-rasm="suv.png">
+                            Savatga qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="mashhur">
+            <h2>Nega aynan biz?</h2>
+
+            <div class="list">
+                <div class="box">
+                    <div class="box-head">Tez yetkazib berish</div>
+                    <div class="box-desc">30 daqiqada eshigingizda</div>
+                </div>
+
+                <div class="box">
+                    <div class="box-head">Yangi masalliqlar</div>
+                    <div class="box-desc">Har kuni yangi tayyorlanadi</div>
+                </div>
+
+                <div class="box">
+                    <div class="box-head">Qulay to'lov</div>
+                    <div class="box-desc">Click, Payme yoki naqd</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="promo">
+            <div class="promo-body">
+                <div class="promo-line">Birinchi buyurtmaga -20% chegirma</div>
+                <div class="promo-line">Promokod: LAZZAT20</div>
+            </div>
+            <div class="promo-dot promo-dot-big"></div>
+            <div class="promo-dot promo-dot-small"></div>
+        </div>
+
+        <div id="biz-haqimizda" class="bottom">
+            <div class="bottom-top">
+                <div class="bottom-logo">Lazzat Restoran</div>
+
+                <div id="aksiyalar" class="bottom-links">
+                    <div>Menyu</div>
+                    <div>Aksiyalar</div>
+                    <div>Yetkazib berish</div>
+                    <div>Biz haqimizda</div>
+                </div>
+
+                <div class="bottom-contact">
+                    <div>Aloqa</div>
+                    <div>+998 90 123 45 67</div>
+                    <div>Toshkent, Amir Temur 1</div>
+                    <div>10:00 - 23:00</div>
+                </div>
+            </div>
+
+            <div class="">© 2026 Lazzat Restoran. Barcha huquqlar himoyalangan.</div>
+        </div>
+    </section>
+
+    <div class="modal" id="kirishModal">
+        <div class="modal-box">
+            <button class="close">X</button>
+            <h2>Kirish</h2>
+            <p>Telefon raqamingizni kiriting.<br>SMS orqali tasdiqlash kodi yuboriladi.</p>
+            <input type="text" value="+998 90 123 45 67">
+            <button class="red-btn">Kod yuborish</button>
+            <a href="#">Hisobingiz yo'qmi? Ro;yxatdan o'tish</a>
+        </div>
+    </div>
+
+    <div class="modal" id="savatModal">
+        <div class="modal-box">
+            <button class="close">X</button>
+            <h2>Savat</h2>
+            <p>Osh (Palov) x1 — 45 000 so'm<br>
+                Lag'mon x2 — 76 000 so'm<br>
+                Yetkazib berish — 15 000 so'm</p>
+            <div class="jami">Jami: 136 000 so'm</div>
+            <button class="red-btn">Buyurtma berish</button>
+            <small>Yetkazib berish vaqti: 30-40 daqiqa</small>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
